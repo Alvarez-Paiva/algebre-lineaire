@@ -1,5 +1,7 @@
 # Algèbre linéaire : notes de cours
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25228834.svg)](https://doi.org/10.5281/zenodo.25228834)
+
 Notes d'un premier cours d'algèbre linéaire, par Juan-Carlos Álvarez Paiva
 (Laboratoire Paul Painlevé, Université de Lille).
 
@@ -38,8 +40,10 @@ Voir [`LICENSE.md`](LICENSE.md).
 Pour citer ces notes, utiliser le bouton « Cite this repository » (à partir de
 `CITATION.cff`), ou :
 
-> J.-C. Álvarez Paiva, *Algèbre linéaire : notes de cours*, 2026.
-> https://github.com/Alvarez-Paiva/algebre-lineaire
+> J.-C. Álvarez Paiva, *Algèbre linéaire : notes de cours*, Zenodo, 2026.
+> https://doi.org/10.5281/zenodo.25228834
+
+Ce DOI couvre toutes les versions et renvoie toujours à la plus récente.
 
 ## Publication
 

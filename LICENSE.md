@@ -22,4 +22,5 @@ version française.
 Une version plus complète de ces notes est en préparation.
 
 Citation suggérée :
-> J.-C. Álvarez Paiva, *Algèbre linéaire : notes de cours*, 2026, CC BY-NC-ND 4.0.
+> J.-C. Álvarez Paiva, *Algèbre linéaire : notes de cours*, Zenodo, 2026,
+> https://doi.org/10.5281/zenodo.25228834, CC BY-NC-ND 4.0.

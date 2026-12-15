@@ -8,6 +8,11 @@ authors:
     affiliation: "Laboratoire Paul Painlevé, Université de Lille, France"
 license: CC-BY-NC-ND-4.0
 version: "v1.0"
+doi: "10.5281/zenodo.25228834"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25228834"
+    description: "DOI de toutes les versions (Zenodo)"
 url: "https://alvarez-paiva.github.io/algebre-lineaire/"
 repository-code: "https://github.com/Alvarez-Paiva/algebre-lineaire"
 date-released: "2026-12-15"
