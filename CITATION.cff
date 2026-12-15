@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Pour citer ces notes, merci d'utiliser les informations ci-dessous."
+title: "Algèbre linéaire : notes de cours"
+type: software
+authors:
+  - family-names: "Álvarez Paiva"
+    given-names: "Juan-Carlos"
+    affiliation: "Laboratoire Paul Painlevé, Université de Lille, France"
+license: CC-BY-NC-ND-4.0
+version: "v1.0"
+url: "https://alvarez-paiva.github.io/algebre-lineaire/"
+repository-code: "https://github.com/Alvarez-Paiva/algebre-lineaire"
+date-released: "2026-12-15"
+keywords:
+  - algèbre linéaire
+  - linear algebra
+  - valeurs propres
+  - forme normale de Jordan
+  - polynôme minimal
+  - calcul fonctionnel
